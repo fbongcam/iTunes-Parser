@@ -317,7 +317,7 @@ public class Parser {
 			library.setLibraryPersistentID(value);
 			break;
 		default:
-			log.warning("Unknown Library key '"+key+"' with value '"+value+"'");
+			log.warning("Unknown Library key '" + key + "' with value '" + value + "'");
 			break;
 		}
 	}
@@ -534,8 +534,13 @@ public class Parser {
         case "Work":
             track.setWork(value);
             break;
+		case "Protected":
+			track.setProtected(Boolean.parseBoolean(value));
+			break;
+		case "Apple Music":
+			track.setAppleMusic(Boolean.parseBoolean(value));
 		default:
-			log.warning("Unknown Track key '"+key+"' with value '"+value+"'");
+			log.warning("Unknown Track key '" + key + "' with value '" + value + "'");
 			break;
 		}
 		
@@ -609,7 +614,7 @@ public class Parser {
             playlist.setDescription(value);
             break;
 		default:
-			log.warning("Unknown Playlist key '"+key+"' with value '"+value+"'");
+			log.warning("Unknown Playlist key '" + key + "' with value '" + value + "'");
 			break;
 		}
 	}
